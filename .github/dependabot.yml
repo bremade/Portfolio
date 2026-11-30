@@ -9,9 +9,13 @@ updates:
     directory: "/frontend" # Location of package manifests
     schedule:
       interval: "weekly"
-    target-branch: "release/dependabot-release"
+    target-branch: "main"
+    commit-message:
+      prefix: "chore(npm-deps)"
   - package-ecosystem: "gomod" # See documentation for possible values
     directory: "/backend" # Location of package manifests
     schedule:
       interval: "weekly"
-    target-branch: "release/dependabot-release"
+    target-branch: "main"
+    commit-message:
+      prefix: "chore(go-deps)"
